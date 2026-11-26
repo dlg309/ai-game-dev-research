@@ -4,6 +4,8 @@ The active game and the earlier research proposal are separate. The public-facin
 
 ## Current Echo Mountain technology and experiment
 
+- **[Proposed] Review 2 account extension, November 26, 2026:** Document sign-up/sign-in, private remote run saves/history, and account settings as an optional extension to the Unity desktop game. Candidate: a small ASP.NET Core HTTPS API, maintained identity provider, and server-owned SQLite store; compare hosted PostgreSQL if deployment needs it. Keep local-only play as the simpler alternative. Rationale: private cross-device progress may help players compare runs, but accounts add cost, privacy duties, and untrusted-score handling. **Status: open, not selected or implemented.** The [Review 2 SPEC](../docs/spec/review-2-creative-spec.md) gives stories, authorization rules, and planned checks.
+
 - **[Proposed] November 17, 2026 engineering sequence:** Audit/reproduce the Unity baseline, finalize checks, integrate visible authored surface zones, validate Windows controls/physics/performance, polish, then consider local ghosts and expansion. Rationale: the opt-in surface code already exists, while course visuals and player-feel evidence do not. Status remains proposed; see the [public roadmap](../docs/roadmap.md).
 
 - **[Fact] Checked November 16, 2026:** The active game is a Unity desktop project. Its runtime owns riding, scoring, local records, and in-memory replay; see the [game repository](https://github.com/dlg309/EchoMountainGame) and [QA record](https://github.com/dlg309/EchoMountainGame/blob/main/docs/QA.md).

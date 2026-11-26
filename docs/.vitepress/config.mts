@@ -10,6 +10,7 @@ export default defineConfig({
     nav: [
       { text: 'Home', link: '/' },
       { text: 'Engineering Plan', link: '/spec/tech-spec' },
+      { text: 'Review 2: Creative SPEC', link: '/spec/review-2-creative-spec' },
       { text: 'Research Log', link: '/research/' },
       { text: 'Snowboarding', link: '/research/snowboarding' },
       { text: 'Peer Reviews', link: '/reviews/' },
@@ -45,6 +46,7 @@ export default defineConfig({
         items: [
           { text: 'Concept Comparison', link: '/spec/concepts' },
           { text: 'Engineering Plan & Architecture', link: '/spec/tech-spec' },
+          { text: 'Review 2: Creative SPEC', link: '/spec/review-2-creative-spec' },
           { text: 'Gated Roadmap', link: '/roadmap' },
           { text: 'Peer Review Loop', link: '/reviews/' }
         ]

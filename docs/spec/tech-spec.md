@@ -1,5 +1,7 @@
 # Technical Specification
 
+The [Review 2 Creative SPEC](/spec/review-2-creative-spec) proposes an **optional** account → play → private save/history → settings journey for Echo Mountain. Its ASP.NET Core/identity-provider/SQLite candidate is **open, not selected or implemented**. The current Unity game remains offline; remote scores would be personal and unverified until server-side validation can establish their integrity.
+
 ## EchoMountain3D engineering plan
 
 **Source audit: November 17, 2026.** [Game source](https://github.com/dlg309/EchoMountainGame), [README](https://github.com/dlg309/EchoMountainGame/blob/main/README.md), [PLANS.md](https://github.com/dlg309/EchoMountainGame/blob/main/PLANS.md), [AGENTS.md](https://github.com/dlg309/EchoMountainGame/blob/main/AGENTS.md), [status](https://github.com/dlg309/EchoMountainGame/blob/main/docs/STATUS.md), and [QA](https://github.com/dlg309/EchoMountainGame/blob/main/docs/QA.md) were inspected at commit `7a22c7b`. `[Fact]` means present in source; `[Tested]` means the linked QA record reports a run; `[Proposed]` and `[Unverified]` are not acceptance claims. The QA record's latest surface build was still pending at its November 13 checkpoint.

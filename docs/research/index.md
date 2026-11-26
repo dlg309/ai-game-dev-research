@@ -10,6 +10,8 @@ For the [current technical specification](/spec/tech-spec), the [Echo Mountain r
 
 ## Source log
 
+**Review 2 source check, November 26, 2026:** The game [README](https://github.com/dlg309/EchoMountainGame/blob/main/README.md), [STATUS](https://github.com/dlg309/EchoMountainGame/blob/main/docs/STATUS.md), [QA](https://github.com/dlg309/EchoMountainGame/blob/main/docs/QA.md), and [PLANS](https://github.com/dlg309/EchoMountainGame/blob/main/PLANS.md) directly support the current riding, tricks, scoring, local record/replay descriptions in the [Creative SPEC](/spec/review-2-creative-spec). STATUS reports the November 18 polished build and 41/41 PlayMode tests, while manual feel and reported restart persistence remain unresolved. These checked files do not verify a free-roam mode or an account backend; neither is listed as current functionality. A repository documentation check does not rerun the game.
+
 | Primary source | Evidence captured | Checked | Limitation / next check |
 | --- | --- | --- | --- |
 | [Echo Mountain project files](https://github.com/dlg309/EchoMountainGame) | [Fact] Inspected commit `7a22c7b`: Unity 6000.3.28f1; pinned URP, Input System, Test Framework; runtime, test, scene, README, PLANS, AGENTS, STATUS and QA. [Tested] QA records the November 13 surface fixtures. | Nov 17, 2026 | Repo inspection does not rerun Unity or establish current standalone gameplay; reproduce gates before claiming release readiness. |

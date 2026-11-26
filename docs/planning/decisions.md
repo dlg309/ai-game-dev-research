@@ -11,6 +11,7 @@ Record what we choose and why. An open question is better than an unsupported an
 | By Nov 11, 2026 | Use Echo Mountain's Unity snowboard game as the active project | Existing Glacier Pass implementation and QA evidence provide a bounded real-time game to evaluate; see the [game source](https://github.com/dlg309/EchoMountainGame) and [QA record](https://github.com/dlg309/EchoMountainGame/blob/main/docs/QA.md) | Current; source checked Nov 16 |
 | Nov 17, 2026 | Stage surface integration before ghosts or expansion | Opt-in response already has simulated-input tests; visible zones, manual feel, and comparable records remain open. This is a sequence for evaluation, not approval to claim the feature complete. | Proposed; see [roadmap](/roadmap) |
 | Pending | Decide whether accounts and remote scores are required | The Unity game currently uses local records, while the earlier account journey remains a course planning question | Open |
+| Nov 26, 2026 | Evaluate a Review 2 account extension | A private cross-device history may support repeat play, but introduces hosting, privacy, and score-integrity work. The [Review 2 SPEC](/spec/review-2-creative-spec) compares it with local-only records. | Proposed; no stack selected or implementation approved |
 | Pending | Select AI tools | Requires task-specific evaluation | Open |
 
 ## Decision record template

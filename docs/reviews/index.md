@@ -4,6 +4,8 @@ Record class checks with evidence. Do not mark planned work as observed. Issue #
 
 ## Review activity
 
+**Review 2 [Planned]:** A classmate should inspect the [Creative SPEC](/spec/review-2-creative-spec), identify current versus proposed features, and challenge the account/privacy flow. Record the real feedback, resulting revision, issue/commit links, and reviewer retry here when available. No Review 2 classmate response or retest has been observed.
+
 | Check | Status | Record |
 | --- | --- | --- |
 | Peer review prompt | [Planned] | **"Open a source in `/research/`, explain a design decision in `/spec/tech-spec`, and spot an unverified assumption."** |
