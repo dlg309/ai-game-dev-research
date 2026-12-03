@@ -1,5 +1,7 @@
 # Snowboard game research for Echo Mountain
 
+For the fresh Unity project, see the [Echo Mountain V3 reuse plan](./v3-unity-reuse). The source observations and test counts below describe the November Glacier Pass research baseline.
+
 **Question.** What makes a short snowboard run worth repeating, and which mechanics can Echo Mountain implement and verify first?
 
 **Audience.** IS218 classmates and developers evaluating a small, testable Unity game. This page explains the current project direction. The earlier [turn-based concept comparison](/spec/concepts) records a prior planning option.

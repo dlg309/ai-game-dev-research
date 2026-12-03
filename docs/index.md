@@ -15,6 +15,8 @@ Welcome to the central research and planning workspace for **IS218-003 — Revie
 
 ## Quick Navigation
 
+- [Echo Mountain V3 Unity reuse plan](/research/v3-unity-reuse) — Existing code to evaluate, package and asset downloads, and a Windows riding-lab test plan.
+
 - [Review 2: Creative SPEC](/spec/review-2-creative-spec) — current Echo Mountain gameplay and the proposed account journey, with review checks.
 - 📘 [Concept Comparison](/spec/concepts) — Evaluation of two bounded creative directions.
 - 🛠️ [Technical Specification](/spec/tech-spec) — current Echo Mountain gameplay and feature status, followed by the historical browser-game plan.

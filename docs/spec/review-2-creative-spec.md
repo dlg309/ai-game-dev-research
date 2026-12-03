@@ -1,5 +1,7 @@
 # Review 2: Creative SPEC — Echo Mountain
 
+**Later source update, December 2, 2026.** The main-branch review snapshot below is preserved for course evidence. A separate [published experimental branch](https://github.com/dlg309/EchoMountainGame/tree/0734794de0ae6575e9740eca744ea3f13a6f6080) contains a local account prototype and free roam. Its [QA record](https://github.com/dlg309/EchoMountainGame/blob/0734794de0ae6575e9740eca744ea3f13a6f6080/docs/QA.md) leaves the manual account journey open. See the [V3 reuse plan](/research/v3-unity-reuse) for what may carry into the fresh project.
+
 **Status: proposed account extension; existing Unity gameplay remains the baseline.** This page specifies a reviewable player journey, not a claim that accounts, an API, or remote saves exist. The [game repository](https://github.com/dlg309/EchoMountainGame) owns implementation; this VitePress site documents the plan. Source check: [README](https://github.com/dlg309/EchoMountainGame/blob/main/README.md), [status](https://github.com/dlg309/EchoMountainGame/blob/main/docs/STATUS.md), [QA](https://github.com/dlg309/EchoMountainGame/blob/main/docs/QA.md), and [milestones](https://github.com/dlg309/EchoMountainGame/blob/main/PLANS.md), accessed **November 26, 2026**.
 
 ## Purpose and audience

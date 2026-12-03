@@ -30,7 +30,8 @@ export default defineConfig({
           { text: 'Engine comparison', link: '/research/engines' },
           { text: 'Source library', link: '/research/sources' },
           { text: 'Source & AI Log', link: '/research/' },
-          { text: 'Snowboard game research', link: '/research/snowboarding' }
+          { text: 'Snowboard game research', link: '/research/snowboarding' },
+          { text: 'V3 Unity reuse plan', link: '/research/v3-unity-reuse' }
         ]
       },
       {

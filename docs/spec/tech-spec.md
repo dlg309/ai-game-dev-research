@@ -1,5 +1,7 @@
 # Technical Specification
 
+**V3 planning update, December 2, 2026.** The fresh Universal 3D project has a separate [reuse and verification plan](/research/v3-unity-reuse). The pinned editor, module inventory, and gameplay evidence below describe the original Unity project. V3 will verify editor version, dependencies and gameplay in its own checkout.
+
 The [Review 2 Creative SPEC](/spec/review-2-creative-spec) proposes an **optional** account → play → private save/history → settings journey for Echo Mountain. Its ASP.NET Core/identity-provider/SQLite candidate is **open, not selected or implemented**. The current Unity game remains offline; remote scores would be personal and unverified until server-side validation can establish their integrity.
 
 ## EchoMountain3D engineering plan
